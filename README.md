@@ -126,10 +126,11 @@ deploy/          docker-compose: API + HAPI FHIR + optional Ollama
 - [Risk register](docs/risk-register.md): hazards, controls, residual risk, and what is not controlled
 - ADRs: [fixed workflow over agent](docs/adr/0001-fixed-workflow-over-agent.md) · [NumPy index](docs/adr/0002-numpy-index.md) · [deterministic eval gate](docs/adr/0003-deterministic-eval-gate.md)
 
-## Author
+## Citation
 
-Motaz Alqaoud, PhD · [motazalqaoud.com](https://motazalqaoud.com) · [Hugging Face](https://huggingface.co/motazalqaoud)
+If you use this software, please cite it; GitHub's "Cite this repository" button reads
+[`CITATION.cff`](CITATION.cff).
 
-A personal project, built with public tools and synthetic data. It does not represent my employer.
+## License
 
-MIT licensed.
+MIT

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "clinical-agent-platform"
+abstract: "Clinical question-answering service over guidelines and FHIR patient data, with dose verification, safety guardrails, an MCP server and an evaluation gate in CI."
+type: software
+authors:
+  - family-names: Alqaoud
+    given-names: Motaz
+date-released: 2026-10-25
+license: MIT
+repository-code: "https://github.com/motazalqaoud/clinical-agent-platform"
